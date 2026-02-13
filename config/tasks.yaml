@@ -1,0 +1,125 @@
+market_research:
+  description: >
+    Conduct market research to identify trends, customer preferences, and competitive landscape in the eco-friendly products industry. This task involves gathering and analyzing data from various sources, such as surveys, industry reports, and social media, to gain insights that can inform marketing strategies and product development.
+    <Product Name>{product_name}</Product Name>
+    <Target Audience>{target_audience}</Target Audience>
+    <Competitors>{competitors}</Competitors>
+    <Product Description>{product_description}</Product Description>
+    <Budget>{budget}</Budget>
+    Current Date: {current_date}
+  expected_output: >
+    A comprehensive market research report that includes:
+    1. An analysis of current market trends in the eco-friendly products industry.
+    2. Insights into customer preferences and behaviors related to eco-friendly products.
+    3. A competitive analysis of key players in the market, including their strengths and weaknesses.
+    4. Recommendations for marketing strategies and product development based on the research findings.
+
+
+prepare_marketing_strategy:
+  description: >
+    Develop a marketing strategy for the company's eco-friendly products based on the insights gained from market research. This task involves creating a detailed plan that outlines the target audience, key messaging, marketing channels, and tactics to effectively promote the products and achieve the company's marketing goals.
+    <Product Name>{product_name}</Product Name>
+    <Target Audience>{target_audience}</Target Audience>
+    <Competitors>{competitors}</Competitors>
+    <Product Description>{product_description}</Product Description>
+    Current Date: {current_date}
+    Refer to the market research report for insights and data to inform the marketing strategy.
+  expected_output: >
+    A comprehensive marketing strategy document that includes:
+    1. A clear definition of the target audience for the eco-friendly products.
+    2. Key messaging that highlights the unique selling points and benefits of the products.
+    3. A selection of marketing channels (e.g., social media, email marketing, influencer partnerships) that will be used to reach the target audience.
+    4. Specific tactics and campaigns that will be implemented to promote the products and drive sales.
+
+
+create_content_calendar:
+  description: >
+    Create a content calendar for the company's marketing campaigns promoting eco-friendly products. This task involves planning and scheduling content across various marketing channels, such as social media, blogs, and email newsletters, to ensure consistent and effective communication with the target audience.
+    <Product Name>{product_name}</Product Name>
+    <Target Audience>{target_audience}</Target Audience>
+    
+    <Product Description>{product_description}</Product Description>
+    Current Date: {current_date}
+   
+  expected_output: >
+    A detailed content calendar that includes:
+    1. A schedule of content to be published across different marketing channels (e.g., social media posts, blog articles, email newsletters) over a specified time period (e.g., one month).
+    2. The type of content to be created (e.g., educational, promotional, user-generated) and the key messages to be conveyed in each piece of content.
+    3. The assigned responsibilities for content creation and publication, ensuring that all team members are aware of their roles in executing the marketing campaigns effectively.
+
+
+prepare_post_drafts:
+  description: >
+    Prepare draft posts for the company's social media marketing campaigns promoting eco-friendly products. This task involves creating engaging and compelling content that resonates with the target audience and effectively communicates the benefits of the products.
+    <Product Name>{product_name}</Product Name>
+    <Target Audience>{target_audience}</Target Audience>
+    
+    <Product Description>{product_description}</Product Description>
+    Current Date: {current_date}
+   
+  expected_output: >
+    A collection of draft social media posts that includes:
+    1. Engaging and compelling content that highlights the unique selling points and benefits of the eco-friendly products.
+    2. A variety of post formats (e.g., images, videos, infographics) that can be used across different social media platforms to capture the attention of the target audience.
+    3. Clear calls-to-action (CTAs) that encourage followers to engage with the content, visit the website, and make a purchase.
+
+
+prepare_scripts_for_reels:
+  description: >
+    Prepare scripts for short-form video content (e.g., Instagram Reels, TikTok) to promote the company's eco-friendly products. This task involves creating concise and engaging scripts that effectively communicate the benefits of the products and resonate with the target audience.
+    <Product Name>{product_name}</Product Name>
+    <Target Audience>{target_audience}</Target Audience>
+    
+    <Product Description>{product_description}</Product Description>
+    Current Date: {current_date}
+  expected_output: >
+    A collection of scripts for short-form video content that includes:
+    1. Concise and engaging scripts that highlight the unique selling points and benefits of the eco-friendly products.
+    2. Creative concepts for video content that can be used to capture the attention of the target audience on platforms like Instagram Reels and TikTok.
+    3. Clear calls-to-action (CTAs) that encourage viewers to engage with the content, visit the website, and make a purchase.
+
+
+content_research_for_blogs:
+  description: >
+    Conduct content research for blog posts that promote the company's eco-friendly products. This task involves gathering information on relevant topics, trends, and keywords related to sustainability and eco-friendly living to create informative and engaging blog content.
+    <Product Name>{product_name}</Product Name>
+    <Target Audience>{target_audience}</Target Audience>
+    
+    <Product Description>{product_description}</Product Description>
+    Current Date: {current_date}
+  expected_output: >
+    A comprehensive research document that includes:
+    1. A list of relevant topics and trends related to sustainability and eco-friendly living that can be used as the basis for blog posts.
+    2. A collection of keywords and phrases that are commonly searched by the target audience when looking for information about eco-friendly products.
+    3. A summary of key insights and data that can be used to inform the content creation process and ensure that the blog posts are informative, engaging, and optimized for search engines.
+
+
+draft_blogs: 
+  description: >
+    Draft blog posts that promote the company's eco-friendly products based on the content research conducted. This task involves creating informative and engaging blog content that educates readers about sustainability and highlights the benefits of the products.
+    <Product Name>{product_name}</Product Name>
+    <Target Audience>{target_audience}</Target Audience>
+    
+    <Product Description>{product_description}</Product Description>
+    Current Date: {current_date}
+  expected_output: >
+    A collection of draft blog posts that includes:
+    1. Informative and engaging content that educates readers about sustainability and the benefits of the company's eco-friendly products.
+    2. Well-structured blog posts that are easy to read and navigate, with clear headings, subheadings, and bullet points where appropriate.
+    3. Optimized content that incorporates relevant keywords and phrases to improve search engine rankings and drive organic traffic to the website.
+
+
+seo_optimization_for_blogs:
+  description: >
+    Optimize blog posts for search engines to improve their visibility and drive organic traffic to the company's website. This task involves implementing SEO best practices, such as keyword optimization, meta descriptions, and internal linking, to enhance the search engine performance of the blog content.
+    <Product Name>{product_name}</Product Name>
+    <Target Audience>{target_audience}</Target Audience>
+    
+    <Product Description>{product_description}</Product Description>
+    Current Date: {current_date}
+  expected_output: >
+    A collection of optimized blog posts that includes:
+    1. Content that incorporates relevant keywords and phrases to improve search engine rankings and drive organic traffic to the website.
+    2. Meta descriptions that accurately summarize the content of each blog post and include target keywords to enhance click-through rates from search engine results pages (SERPs).
+    3. Internal links that connect related blog posts and other relevant pages on the website, improving site navigation and enhancing SEO performance.
+    
